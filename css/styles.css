@@ -23,7 +23,7 @@ body {
 
 .gallery-item {
   overflow: hidden;
-  aspect-ratio: 1.5;
+  aspect-ratio: 1.8;
   background-color: #f4f4f4;
 }
 
